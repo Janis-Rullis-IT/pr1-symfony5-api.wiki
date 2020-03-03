@@ -1,1 +1,2 @@
-* [Uses cases and Conditions](https://github.com/janis-rullis/pr1/wiki/Uses-cases-and-Conditions)
+* [Uses cases and Conditions.](https://github.com/janis-rullis/pr1/wiki/Uses-cases-and-Conditions)
+* [Development notes / conclusions.](https://github.com/janis-rullis/pr1/wiki/Development-notes---conclusions)
