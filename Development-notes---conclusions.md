@@ -14,6 +14,19 @@ This approach allows foreseeing all nuisance that would take much more time when
 Better done, than perfect. Focus on basic needs first, then on extras if there's spare time.
 This approach allows for delivering a stable solution than feature-rich and non-working.
 
+### [#4](https://github.com/janis-rullis/pr1/milestone/4) Incremental updates on separate branches
+
+Allows implementing updates in an isolated environment.
+
+### [#4](https://github.com/janis-rullis/pr1/milestone/4) Organize tasks in milestones and keep them small
+
+This allows us to set estimates and have a better view of each moving part. The smaller the milestone the easier will it be to manage, estimate and prioritize it.
+
+### [#4](### [#4](https://github.com/janis-rullis/pr1/milestone/4) Organize tasks in milestones and keep them small) Set estimates. Better unrealistic than none
+
+Estimates inform about the plan and forces to have a more focused view on it. 
+Wrong estimates are good because there they reveal that estimates need to be improved. After some times estimates will improve.
+
 ## Avoid
 
 ### Optimistic estimates
