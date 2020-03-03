@@ -1,6 +1,6 @@
 ## KEEPERS
 
-### [#1](https://github.com/janis-rullis/pr1/milestone/1?closed=1) Spend a decent time for the PLANNING and USE CASES #1
+### [#1](https://github.com/janis-rullis/pr1/milestone/1?closed=1) Spend a decent time for the PLANNING and USE CASES
 
 This approach allows foreseeing all nuisance that would take much more time when finding out later in the development or testing stage.
 
